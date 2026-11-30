@@ -33,5 +33,33 @@
     "comentarios": 0
    }
   ]
+ },
+ {
+  "semana": "2026-11-23 a 2026-11-29",
+  "data": "2026-11-30",
+  "seguidores": 13,
+  "publicacoes": [
+   {
+    "id": "18117968231037794",
+    "data": "2026-11-23",
+    "serie": "prazos",
+    "gostos": 2,
+    "comentarios": 0
+   },
+   {
+    "id": "17914401063303108",
+    "data": "2026-11-24",
+    "serie": "noticia",
+    "gostos": 3,
+    "comentarios": 0
+   },
+   {
+    "id": "18231407371333874",
+    "data": "2026-11-25",
+    "serie": "aprender",
+    "gostos": 1,
+    "comentarios": 0
+   }
+  ]
  }
 ]
