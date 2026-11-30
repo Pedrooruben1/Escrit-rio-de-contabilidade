@@ -4,14 +4,14 @@
  "fundo": "azul",
  "publicar_as": "18:00",
  "proposta": 1,
- "estado": "pendente",
+ "estado": "aprovada",
  "enviado_em": "2026-11-30T13:51:13Z",
  "tentativas": 1,
- "opcao_aprovada": null,
+ "opcao_aprovada": "A",
  "publicar_video": false,
  "media_id": null,
  "permalink": null,
- "ultima_resposta": null,
+ "ultima_resposta": "2026-11-30T15:19:56.609Z",
  "opcoes": {
   "A": {
    "tema": "Prazos da semana de 30/11 a 6/12 (prestação do IMI e IUC de novembro, até 30/11)",
