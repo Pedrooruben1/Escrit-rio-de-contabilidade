@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-01",
+ "serie": "story",
+ "fundo": "branco",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Prazo para comunicar à AT os elementos das faturas emitidas em novembro (quiz)",
+   "formato": "Só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-01/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "quiz: Elementos das faturas de novembro: até que dia se comunicam à AT? | Até 7 de dezembro (certa) / Até 15 de dezembro / Até 31 de dezembro. A obrigação é de quem tem sede, estabelecimento estável ou domicílio fiscal em Portugal e aqui pratica operações sujeitas a IVA; sem faturas emitidas, comunica-se a inexistência"
+  }
+ }
+}
