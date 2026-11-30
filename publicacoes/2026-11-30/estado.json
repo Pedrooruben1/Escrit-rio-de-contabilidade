@@ -1,0 +1,32 @@
+{
+ "data": "2026-11-30",
+ "serie": "prazos",
+ "fundo": "azul",
+ "publicar_as": "18:00",
+ "proposta": 1,
+ "estado": "pendente",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Prazos da semana de 30/11 a 6/12 (prestação do IMI e IUC de novembro, até 30/11)",
+   "formato": "imagem única",
+   "imagens": [
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-11-30/slide_1.png"
+   ],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-11-30/story.png",
+   "descritivo": "Há dois pagamentos com prazo até hoje, segunda-feira, 30 de novembro, para quem tem imóveis ou veículos em certas condições.\n\nIMI: em regra, paga-se em novembro a 2.ª prestação do Imposto Municipal sobre Imóveis de 2025, se o imposto ficou acima de 100 € e até 500 €, ou a 3.ª prestação, se passou dos 500 €.\n\nIUC: em regra, paga-se em novembro o Imposto Único de Circulação dos veículos cujo aniversário da matrícula é em novembro.\n\nO prazo seguinte é na segunda, 7 de dezembro: quem pratica em Portugal operações sujeitas a IVA comunica à Autoridade Tributária (AT) os elementos das faturas emitidas em novembro, ou que não emitiu nenhuma.\n\nEnvie a quem ainda não tratou do IMI ou do IUC.\n#IMI #IUC #prazosfiscais #impostos",
+   "texto_alternativo": [
+    "Fundo azul com a frase \"IMI e IUC de novembro: o prazo acaba hoje, 30/11\", uma casa, uma folha de calendário com o dia 30 rodeado a âmbar e um carro."
+   ],
+   "story_texto": "quiz: Em 2026, em que mês se paga o IUC de um carro? | Em regra, no mês do aniversário da matrícula (certa) / Em janeiro / Em abril (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}

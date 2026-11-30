@@ -1,0 +1,20 @@
+{
+ "semana_inicio": "2026-11-30",
+ "semana_fim": "2026-12-06",
+ "prazos": [
+  {
+   "data": "2026-11-30",
+   "titulo": "IMI: prestação de novembro",
+   "quem": "Quem tem imóveis",
+   "descricao": "Pagamento da 2.ª prestação do IMI de 2025, se o imposto ficou acima de 100 € e até 500 €, ou da 3.ª prestação, se passou dos 500 €.",
+   "fonte": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/calendario_fiscal/Documents/Obrigacoes_pagamento.pdf"
+  },
+  {
+   "data": "2026-11-30",
+   "titulo": "IUC dos veículos com matrícula de novembro",
+   "quem": "Quem tem carro ou outro veículo",
+   "descricao": "Pagamento do Imposto Único de Circulação dos veículos cujo aniversário da matrícula é em novembro.",
+   "fonte": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/calendario_fiscal/Documents/Obrigacoes_pagamento.pdf"
+  }
+ ]
+}
