@@ -1,40 +1,40 @@
 {
- "data": "2026-12-02",
- "serie": "aprender",
- "fundo": "branco",
- "publicar_as": "13:00",
- "proposta": 1,
- "estado": "pendente",
- "enviado_em": "2026-12-01T19:01:25Z",
- "tentativas": 1,
- "opcao_aprovada": null,
- "publicar_video": false,
- "media_id": null,
- "permalink": null,
- "ultima_resposta": null,
- "opcoes": {
-  "A": {
-   "tema": "Regime simplificado do IRS: como os coeficientes definem o rendimento tributável",
-   "formato": "carrossel de 5 imagens",
-   "imagens": [
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_1.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_2.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_3.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_4.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_5.png"
-   ],
-   "video": null,
-   "capa": null,
-   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/story.png",
-   "descritivo": "No regime simplificado do IRS, a lei aplica um coeficiente a cada tipo de rendimento para chegar ao rendimento tributável.\n\nExemplo simplificado: um trabalhador independente com uma profissão da tabela do artigo 151.º do Código do IRS recebeu 10 000 € num ano.\n\n1. Coeficiente\nNas profissões da tabela aplica-se 0,75. Nas vendas de mercadorias e produtos (e, em regra, na restauração e hotelaria) o coeficiente é 0,15. Nas outras prestações de serviços é 0,35.\n\n2. Rendimento tributável\n10 000 € × 0,75 = 7 500 €. Se fossem vendas, seria 10 000 € × 0,15 = 1 500 €.\n\n3. Os 15% de despesas\nCom os coeficientes 0,75 e 0,35, parte da dedução depende de despesas e encargos efetivamente suportados. A lei soma, entre outras, a dedução específica (ou as contribuições obrigatórias, se forem maiores), despesas com pessoal, rendas e faturas da atividade comunicadas à AT. Se essa soma ficar abaixo de 15% dos rendimentos brutos destes serviços, a diferença acresce ao rendimento tributável. O exemplo acima não conta com este acréscimo.\n\nO regime simplificado aplica-se, em regra, a quem não ultrapassou 200 000 € ilíquidos de rendimentos da categoria B no ano anterior, e pode optar-se pela contabilidade organizada. Para quem inicia atividade, os coeficientes 0,75 e 0,35 são reduzidos em 50% no primeiro ano e em 25% no segundo, se nesses anos não houver rendimentos das categorias A ou H e não tiver havido cessação de atividade há menos de cinco anos. Há outros coeficientes, por exemplo 1 para serviços prestados a certas sociedades em que o próprio ou a família tem participação.\n\nEnvie a quem está a pensar abrir atividade.\n#regimesimplificado #recibosverdes #irs #trabalhadorindependente",
-   "texto_alternativo": [
-    "Ilustração de um recibo de 10 000 a cair numa peneira, de onde sai uma pequena pilha de moedas em destaque, com o texto \"No regime simplificado, o rendimento tributável é, em regra, uma parte do que se recebe\".",
-    "Peneira com 10 000 a entrar por cima, a indicação \"× 0,75\" em destaque ao lado e 7 500 a sair por baixo, com o texto \"Essa parte sai de um coeficiente que a lei fixa para cada tipo de rendimento\".",
-    "Três barras de alturas diferentes com 0,15 (vendas), 0,35 (serviços) e 0,75 (tabela 151.º), a mais alta em destaque, com o texto \"Vendas: 0,15. Outros serviços: 0,35. Profissões da tabela do artigo 151.º: 0,75\".",
-    "Barra de 10 000 com a indicação ×0,75, dividida em 7 500, em destaque, e 2 500, com o texto \"Exemplo simplificado: 10 000 € de profissão da tabela × 0,75 = 7 500 € de rendimento tributável\".",
-    "Coluna marcada 15% com duas faturas em baixo e a parte de cima vazia em destaque, com uma seta para uma pilha de moedas com um sinal de mais, com o texto \"Com 0,75 e 0,35, o que faltar para 15% dos rendimentos brutos em despesas previstas acresce\"."
-   ],
-   "story_texto": "Story: quiz: Que coeficiente se aplica às vendas de mercadorias? | 0,15 (certa); 0,35; 0,75 (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  "data": "2026-12-02",
+  "serie": "aprender",
+  "fundo": "branco",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "aprovada",
+  "enviado_em": "2026-12-01T19:01:25Z",
+  "tentativas": 1,
+  "opcao_aprovada": "A",
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": "2026-12-01T20:30:27.431Z",
+  "opcoes": {
+    "A": {
+      "tema": "Regime simplificado do IRS: como os coeficientes definem o rendimento tributável",
+      "formato": "carrossel de 5 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/slide_5.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-02/story.png",
+      "descritivo": "No regime simplificado do IRS, a lei aplica um coeficiente a cada tipo de rendimento para chegar ao rendimento tributável.\n\nExemplo simplificado: um trabalhador independente com uma profissão da tabela do artigo 151.º do Código do IRS recebeu 10 000 € num ano.\n\n1. Coeficiente\nNas profissões da tabela aplica-se 0,75. Nas vendas de mercadorias e produtos (e, em regra, na restauração e hotelaria) o coeficiente é 0,15. Nas outras prestações de serviços é 0,35.\n\n2. Rendimento tributável\n10 000 € × 0,75 = 7 500 €. Se fossem vendas, seria 10 000 € × 0,15 = 1 500 €.\n\n3. Os 15% de despesas\nCom os coeficientes 0,75 e 0,35, parte da dedução depende de despesas e encargos efetivamente suportados. A lei soma, entre outras, a dedução específica (ou as contribuições obrigatórias, se forem maiores), despesas com pessoal, rendas e faturas da atividade comunicadas à AT. Se essa soma ficar abaixo de 15% dos rendimentos brutos destes serviços, a diferença acresce ao rendimento tributável. O exemplo acima não conta com este acréscimo.\n\nO regime simplificado aplica-se, em regra, a quem não ultrapassou 200 000 € ilíquidos de rendimentos da categoria B no ano anterior, e pode optar-se pela contabilidade organizada. Para quem inicia atividade, os coeficientes 0,75 e 0,35 são reduzidos em 50% no primeiro ano e em 25% no segundo, se nesses anos não houver rendimentos das categorias A ou H e não tiver havido cessação de atividade há menos de cinco anos. Há outros coeficientes, por exemplo 1 para serviços prestados a certas sociedades em que o próprio ou a família tem participação.\n\nEnvie a quem está a pensar abrir atividade.\n#regimesimplificado #recibosverdes #irs #trabalhadorindependente",
+      "texto_alternativo": [
+        "Ilustração de um recibo de 10 000 a cair numa peneira, de onde sai uma pequena pilha de moedas em destaque, com o texto \"No regime simplificado, o rendimento tributável é, em regra, uma parte do que se recebe\".",
+        "Peneira com 10 000 a entrar por cima, a indicação \"× 0,75\" em destaque ao lado e 7 500 a sair por baixo, com o texto \"Essa parte sai de um coeficiente que a lei fixa para cada tipo de rendimento\".",
+        "Três barras de alturas diferentes com 0,15 (vendas), 0,35 (serviços) e 0,75 (tabela 151.º), a mais alta em destaque, com o texto \"Vendas: 0,15. Outros serviços: 0,35. Profissões da tabela do artigo 151.º: 0,75\".",
+        "Barra de 10 000 com a indicação ×0,75, dividida em 7 500, em destaque, e 2 500, com o texto \"Exemplo simplificado: 10 000 € de profissão da tabela × 0,75 = 7 500 € de rendimento tributável\".",
+        "Coluna marcada 15% com duas faturas em baixo e a parte de cima vazia em destaque, com uma seta para uma pilha de moedas com um sinal de mais, com o texto \"Com 0,75 e 0,35, o que faltar para 15% dos rendimentos brutos em despesas previstas acresce\"."
+      ],
+      "story_texto": "Story: quiz: Que coeficiente se aplica às vendas de mercadorias? | 0,15 (certa); 0,35; 0,75 (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
   }
- }
 }
