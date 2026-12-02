@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-03",
+  "serie": "story",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "so_story",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Limite de rendimentos do regime simplificado do IRS, 200 000 € (quiz)",
+      "formato": "Só story",
+      "imagens": [],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-03/story.png",
+      "descritivo": "",
+      "texto_alternativo": [],
+      "story_texto": "quiz: Regime simplificado: qual é, em regra, o limite de rendimentos? | 100 000 € / 200 000 € (certa) / 500 000 €. O limite é o montante anual ilíquido de rendimentos empresariais e profissionais do período de tributação anterior; no ano de início de atividade, conta o valor estimado na declaração de início. O regime só cessa se o limite for ultrapassado em dois períodos de tributação consecutivos, ou num só em mais de 25%. Quem está abrangido pode optar pela contabilidade organizada, na declaração de início de atividade ou até ao fim de março do ano em que quer mudar."
+    }
+  }
+}
