@@ -4,13 +4,13 @@
   "fundo": "branco",
   "publicar_as": "13:00",
   "proposta": 1,
-  "estado": "aprovada",
+  "estado": "publicada",
   "enviado_em": "2026-12-01T19:01:25Z",
   "tentativas": 1,
   "opcao_aprovada": "A",
   "publicar_video": false,
-  "media_id": null,
-  "permalink": null,
+  "media_id": "18118295738162663",
+  "permalink": "https://www.instagram.com/p/DgcnQlsjT1b/",
   "ultima_resposta": "2026-12-01T20:30:27.431Z",
   "opcoes": {
     "A": {
