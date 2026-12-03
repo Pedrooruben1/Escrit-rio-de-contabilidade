@@ -1,0 +1,52 @@
+Proposta para sexta-feira, 04/12/2026 · Reel (Aprender)
+
+Recomendação: Publicação + story, porque é o dia do Reel da grelha e o tema tem um processo com passos que ganha com movimento.
+
+Tema: Retenção na fonte do IRS: retida no salário por conta do imposto do ano e deduzida a esse imposto no ano seguinte
+Porquê este tema: quase todos os trabalhadores por conta de outrem têm IRS retido no salário, mas poucos sabem que é retido por conta do imposto do ano, entregue ao Estado até ao dia 20 do mês seguinte, e que é da comparação com o imposto que vem o reembolso ou o valor a pagar. Continua útil daqui a um ano.
+Formato: Reel de 24 segundos (6 cenas) com capa
+Fundo: azul, texto creme e destaque em âmbar
+Publicar às: sexta, 04/12, às 13h00
+Vídeo:
+Cena 1: "Em regra, quem paga o salário retém parte do IRS." Um recibo com "Salário" desenha-se e uma moeda com "IRS" sai dele para um tabuleiro ao lado.
+Cena 2: "Entrega esse valor ao Estado até ao dia 20 do mês seguinte." Folha de calendário com o 20 a âmbar; a moeda desliza até um edifício com colunas e a palavra "Estado".
+Cena 3: "É um adiantamento, por conta do imposto desse ano." Uma linha de janeiro a dezembro desenha-se enquanto as moedas se empilham num frasco com "IRS".
+Cena 4: "No ano seguinte, o IRS retido é deduzido ao imposto." Uma barra "Imposto"; um bloco a âmbar "− Retido" entra e tapa o topo da barra, e o que sobra fica marcado como "diferença".
+Cena 5: "Exemplo: retido 1 200 €, imposto 1 000 €. Reembolso: 200 €." Duas barras, "Retido" (1 200 €) e "Imposto" (1 000 €); o pedaço a âmbar que sobra na primeira sai para o lado com "200 €" e fica o contorno tracejado.
+Cena 6: "Se o retido não chegar, paga-se a diferença no ano seguinte." Barras "Retido" (800 €) e "Imposto" (1 000 €); um bloco a âmbar entra para completar a primeira, com "200 € a pagar".
+Vídeo (ficheiro): https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/video.mp4
+
+Descritivo para o Instagram:
+Quem recebe salário tem, em regra, IRS retido todos os meses. Veja como esse valor conta no ano seguinte.
+
+1. Em cada pagamento do salário
+Quem paga o salário deduz uma parte por conta do IRS desse ano e entrega-a ao Estado até ao dia 20 do mês seguinte.
+
+2. No ano seguinte
+As importâncias retidas são deduzidas ao imposto do ano em que foram retidas.
+
+3. Exemplo (valores redondos)
+Retido no ano: 1 200 €. Imposto devido: 1 000 €. 1 200 € − 1 000 € = 200 € de reembolso.
+Se o retido fosse 800 €, faltariam 200 € (1 000 € − 800 €), a pagar no ano seguinte.
+
+Resultado
+A retenção é feita por conta do imposto. Retido a mais, a diferença é restituída. Retido a menos, paga-se a diferença.
+
+O exemplo simplifica: não mostra como se chega ao imposto devido.
+
+Guarde para ler o resultado do próximo IRS.
+
+#IRS #retencaonafonte #salario #financaspessoais
+
+Texto alternativo:
+Vídeo desenhado à mão em fundo azul que mostra o IRS retido, em regra, todos os meses no salário, entregue ao Estado até ao dia 20 do mês seguinte e deduzido ao imposto no ano seguinte. No exemplo, 1 200 € retidos e 1 000 € de imposto dão 200 € de reembolso.
+
+Story: quiz: Até que dia do mês seguinte se entrega o IRS retido? | dia 10 / dia 20 (certa) / dia 30. As quantias retidas sobre salários e pensões entregam-se até ao dia 20 do mês seguinte àquele em que foram deduzidas (artigo 98.º, n.º 3, do Código do IRS). (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte:
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs98.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs99.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs97.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs96.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78.aspx
+Conta verificada: 1 200 − 1 000 = 200; 1 000 − 800 = 200
