@@ -1,0 +1,46 @@
+{
+ "data": "2026-12-05",
+ "serie": "curiosidade",
+ "fundo": "branco",
+ "publicar_as": "18:00",
+ "proposta": 1,
+ "estado": "pendente",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "A história do NIF: de um decreto-lei de 1979 aos nove dígitos de hoje",
+   "formato": "carrossel de 8 imagens (história)",
+   "imagens": [
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_1.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_2.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_3.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_4.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_5.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_6.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_7.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/slide_8.png"
+   ],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-05/story.png",
+   "descritivo": "Para quem dá o NIF ao comprar: como é formado o número e de onde vêm as regras.\n\nO Decreto-Lei n.º 463/79, de 30 de novembro, já fixava um prazo para comunicar alterações ao registo de contribuintes. Em 27 de fevereiro de 2013 entrou em vigor o Decreto-Lei n.º 14/2013, sobre a atribuição do NIF, e esse prazo passou a 15 dias. Com ele, se a mesma pessoa tiver várias inscrições, o registo é cancelado por decisão do diretor-geral da AT.\n\nO NIF de uma pessoa singular tem nove dígitos: os oito primeiros são sequenciais e o último é um dígito de controlo. Em 2019, a AT atribuía NIF da gama 2 e previa começar a atribuir a gama 3.\n\nQuem tem Cartão de Cidadão já tem o NIF atribuído. Com Cartão de Cidadão, a alteração do domicílio fiscal faz-se junto dos serviços de receção do cartão.\n\nEnvie a quem acabou de mudar de morada.\n\n#nif #financaspessoais #curiosidades #impostos",
+   "texto_alternativo": [
+    "Desenho de uma folha escrita com o ano 1979 em destaque e uma caneta ao lado, com o texto: Em 1979, um decreto-lei já fixava um prazo para comunicar alterações ao registo.",
+    "Nove quadrados em fila, os oito primeiros sobre uma seta e o último em destaque com um visto, com o texto: O NIF de uma pessoa singular tem nove dígitos: oito sequenciais e um de controlo.",
+    "Uma pessoa em traço simples a segurar um cartão de identificação, com um visto ao lado, e o texto: O Cartão de Cidadão foi criado em 2007. Quem o tem já tem o NIF atribuído.",
+    "Uma folha de texto com um carimbo redondo com 2013, e o texto: Em 2013 entra em vigor um decreto-lei novo sobre o NIF: o 14/2013.",
+    "Dois cartões iguais lado a lado, o segundo riscado com um X, e o texto: Com ele, se a mesma pessoa tiver várias inscrições, o registo é cancelado.",
+    "Um dispensador de senhas com a senha 2 rasgada e a senha 3 em destaque, e o texto: Em 2019, a AT dava NIF da gama 2 a pessoas singulares e previa passar à gama 3.",
+    "Um calendário com o número 15 e um formulário com uma seta para um edifício com colunas, e o texto: Uma alteração aos dados do registo comunica-se à AT no prazo de 15 dias.",
+    "Uma pessoa com um cartão em destaque, rodeada por um saco de compras, um contrato assinado e um edifício com colunas, e o texto: O mesmo número serve para comprar, fazer contratos ou abrir contas bancárias."
+   ],
+   "story_texto": "quiz: Quantos dígitos tem o seu NIF? | 8; 9 (certa); 10 (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}
