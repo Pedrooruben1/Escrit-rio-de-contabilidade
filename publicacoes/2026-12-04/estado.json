@@ -1,32 +1,32 @@
 {
-  "data": "2026-12-04",
-  "serie": "reel",
-  "fundo": "azul",
-  "publicar_as": "13:00",
-  "proposta": 1,
-  "estado": "pendente",
-  "enviado_em": "2026-12-03T19:00:35Z",
-  "tentativas": 1,
-  "opcao_aprovada": null,
-  "publicar_video": false,
-  "media_id": null,
-  "permalink": null,
-  "ultima_resposta": null,
-  "opcoes": {
-    "A": {
-      "tema": "Retenção na fonte do IRS: retida no salário por conta do imposto do ano e deduzida a esse imposto no ano seguinte",
-      "formato": "Reel",
-      "imagens": [
-        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/capa.png"
-      ],
-      "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/video.mp4",
-      "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/capa.png",
-      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/story.png",
-      "descritivo": "Quem recebe salário tem, em regra, IRS retido todos os meses. Veja como esse valor conta no ano seguinte.\n\n1. Em cada pagamento do salário\nQuem paga o salário deduz uma parte por conta do IRS desse ano e entrega-a ao Estado até ao dia 20 do mês seguinte.\n\n2. No ano seguinte\nAs importâncias retidas são deduzidas ao imposto do ano em que foram retidas.\n\n3. Exemplo (valores redondos)\nRetido no ano: 1 200 €. Imposto devido: 1 000 €. 1 200 € − 1 000 € = 200 € de reembolso.\nSe o retido fosse 800 €, faltariam 200 € (1 000 € − 800 €), a pagar no ano seguinte.\n\nResultado\nA retenção é feita por conta do imposto. Retido a mais, a diferença é restituída. Retido a menos, paga-se a diferença.\n\nO exemplo simplifica: não mostra como se chega ao imposto devido.\n\nGuarde para ler o resultado do próximo IRS.\n\n#IRS #retencaonafonte #salario #financaspessoais",
-      "texto_alternativo": [
-        "Vídeo desenhado à mão em fundo azul que mostra o IRS retido, em regra, todos os meses no salário, entregue ao Estado até ao dia 20 do mês seguinte e deduzido ao imposto no ano seguinte. No exemplo, 1 200 € retidos e 1 000 € de imposto dão 200 € de reembolso."
-      ],
-      "story_texto": "quiz: Até que dia do mês seguinte se entrega o IRS retido? | dia 10 / dia 20 (certa) / dia 30. As quantias retidas sobre salários e pensões entregam-se até ao dia 20 do mês seguinte àquele em que foram deduzidas (artigo 98.º, n.º 3, do Código do IRS)."
-    }
+ "data": "2026-12-04",
+ "serie": "reel",
+ "fundo": "azul",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "aprovada",
+ "enviado_em": "2026-12-03T19:00:35Z",
+ "tentativas": 1,
+ "opcao_aprovada": "A",
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": "2026-12-03T22:34:36.021Z",
+ "opcoes": {
+  "A": {
+   "tema": "Retenção na fonte do IRS: retida no salário por conta do imposto do ano e deduzida a esse imposto no ano seguinte",
+   "formato": "Reel",
+   "imagens": [
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/capa.png"
+   ],
+   "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/video.mp4",
+   "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/capa.png",
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-04/story.png",
+   "descritivo": "Quem recebe salário tem, em regra, IRS retido todos os meses. Veja como esse valor conta no ano seguinte.\n\n1. Em cada pagamento do salário\nQuem paga o salário deduz uma parte por conta do IRS desse ano e entrega-a ao Estado até ao dia 20 do mês seguinte.\n\n2. No ano seguinte\nAs importâncias retidas são deduzidas ao imposto do ano em que foram retidas.\n\n3. Exemplo (valores redondos)\nRetido no ano: 1 200 €. Imposto devido: 1 000 €. 1 200 € − 1 000 € = 200 € de reembolso.\nSe o retido fosse 800 €, faltariam 200 € (1 000 € − 800 €), a pagar no ano seguinte.\n\nResultado\nA retenção é feita por conta do imposto. Retido a mais, a diferença é restituída. Retido a menos, paga-se a diferença.\n\nO exemplo simplifica: não mostra como se chega ao imposto devido.\n\nGuarde para ler o resultado do próximo IRS.\n\n#IRS #retencaonafonte #salario #financaspessoais",
+   "texto_alternativo": [
+    "Vídeo desenhado à mão em fundo azul que mostra o IRS retido, em regra, todos os meses no salário, entregue ao Estado até ao dia 20 do mês seguinte e deduzido ao imposto no ano seguinte. No exemplo, 1 200 € retidos e 1 000 € de imposto dão 200 € de reembolso."
+   ],
+   "story_texto": "quiz: Até que dia do mês seguinte se entrega o IRS retido? | dia 10 / dia 20 (certa) / dia 30. As quantias retidas sobre salários e pensões entregam-se até ao dia 20 do mês seguinte àquele em que foram deduzidas (artigo 98.º, n.º 3, do Código do IRS)."
   }
+ }
 }
