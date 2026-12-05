@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-06",
+ "serie": "story",
+ "fundo": "branco",
+ "publicar_as": "18:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Sondagem sobre o domicílio fiscal (a morada registada nas Finanças), ligada ao carrossel da história do NIF",
+   "formato": "Só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-06/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "sondagem: A sua morada nas Finanças está atualizada? | Sim / Não sei (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}

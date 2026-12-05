@@ -1,0 +1,13 @@
+Proposta para domingo, 06/12/2026 · Só story
+
+Recomendação: Só story, porque ao domingo a grelha tem só story e não encontrei notícia que mude alguma coisa para as pessoas.
+
+Tema: Sondagem sobre o domicílio fiscal (a morada registada nas Finanças), ligada ao carrossel de sábado sobre a história do NIF.
+Porquê este tema: Segundo o Ofício Circulado n.º 90017 da AT, de 26/02/2013, o Decreto-Lei n.º 14/2013 fixou em 15 dias o prazo para comunicar à AT a alteração dos elementos do registo. O mesmo ofício diz que quem tem Cartão de Cidadão altera o domicílio fiscal junto dos serviços de receção do cartão. O story pergunta só se a morada está atualizada, sem afirmar prazos.
+Fundo: branco, com texto azul e destaque em âmbar
+Publicar às: story à mão no domingo, 06/12, à hora que quiserem
+
+Story: sondagem: A sua morada nas Finanças está atualizada? | Sim / Não sei (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/ofic_circ_90017.pdf
+Por confirmar: não consegui abrir a versão consolidada atual do Decreto-Lei n.º 14/2013 nem confirmar numa fonte atual o procedimento do Cartão de Cidadão (a fonte é de 2013 e pode haver alterações posteriores). Por isso, o prazo de 15 dias e o procedimento ficaram fora do story e só aparecem aqui como contexto.
