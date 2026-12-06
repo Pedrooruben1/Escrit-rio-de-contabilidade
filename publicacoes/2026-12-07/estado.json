@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-07",
+ "serie": "prazos",
+ "fundo": "branco",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "pendente",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Prazos da semana de 7 a 13/12 (faturas de novembro a 7/12; Declaração Mensal de Remunerações à AT e à Segurança Social a 10/12)",
+   "formato": "carrossel de 3 imagens",
+   "imagens": [
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-07/slide_1.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-07/slide_2.png",
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-07/slide_3.png"
+   ],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-07/story.png",
+   "descritivo": "Esta semana há três prazos para quem fatura ou tem trabalhadores.\n\nAté segunda, 7 de dezembro: quem tem sede, estabelecimento estável ou domicílio fiscal em Portugal e aqui pratica operações sujeitas a IVA comunica à Autoridade Tributária e Aduaneira (AT) os elementos das faturas emitidas em novembro, ou que não emitiu nenhuma.\n\nAté quinta, 10 de dezembro: as entidades devedoras de rendimentos do trabalho dependente enviam à AT a Declaração Mensal de Remunerações de novembro, com esses rendimentos, as retenções de IRS e as deduções de contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e de quotizações sindicais.\n\nNo mesmo dia acaba o prazo da Declaração Mensal de Remunerações de novembro à Segurança Social, a cargo das entidades empregadoras. Só conta como entregue na data em que o sistema da Segurança Social a valida.\n\nEnvie a quem processa os salários da empresa.\n#prazosfiscais #faturas #segurancasocial #salarios #empresas",
+   "texto_alternativo": [
+    "Fundo branco com a frase \"Esta semana há três prazos para quem fatura ou tem trabalhadores: 7 e 10 de dezembro\" e uma fila de calendário de 7 a 13 com o 7 e o 10 rodeados a âmbar, e \"×2\" junto ao 10.",
+    "Fundo branco com a frase \"Até 7/12: comunicar à AT os elementos das faturas de novembro, ou que não emitiu nenhuma\", duas faturas com uma seta para um ecrã com um visto a âmbar.",
+    "Fundo branco com a frase \"Até 10/12: entregar a Declaração Mensal de Remunerações de novembro à AT e à Segurança Social\" e duas folhas a âmbar, cada uma com uma seta para um edifício de colunas, um marcado AT e outro SS (Segurança Social)."
+   ],
+   "story_texto": "quiz: Até que dia se entrega a Declaração Mensal de Remunerações? | Dia 5 de dezembro / Dia 10 de dezembro (certa) / Dia 20 de dezembro (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}
