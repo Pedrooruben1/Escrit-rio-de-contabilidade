@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-08",
+ "serie": "story",
+ "fundo": "azul",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Quiz: prazo de pagamento do subsídio de Natal no setor privado (até 15 de dezembro, art. 263.º do Código do Trabalho)",
+   "formato": "Só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-08/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "quiz: Até que dia deve ser pago o subsídio de Natal no setor privado? | 30 de novembro / 15 de dezembro (certa) / 24 de dezembro. Pelo artigo 263.º do Código do Trabalho, o valor é igual a um mês de retribuição e é proporcional ao tempo de serviço no ano de admissão, no ano de cessação do contrato e em caso de suspensão do contrato por facto respeitante ao trabalhador. A violação desta regra é contraordenação muito grave. No setor público, o pagamento é feito no mês de novembro (artigo 151.º da Lei Geral do Trabalho em Funções Públicas). (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}
