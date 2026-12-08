@@ -1,42 +1,42 @@
 {
- "data": "2026-12-09",
- "serie": "aprender",
- "fundo": "azul",
- "publicar_as": "13:00",
- "proposta": 1,
- "estado": "pendente",
- "enviado_em": "2026-12-08T19:01:17Z",
- "tentativas": 1,
- "opcao_aprovada": null,
- "publicar_video": false,
- "media_id": null,
- "permalink": null,
- "ultima_resposta": null,
- "opcoes": {
-  "A": {
-   "tema": "Dedução das despesas gerais familiares no IRS (art. 78.º-B do CIRS): 35%, limite 250 € por sujeito passivo",
-   "formato": "carrossel de 6 imagens",
-   "imagens": [
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_1.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_2.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_3.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_4.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_5.png",
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_6.png"
-   ],
-   "video": null,
-   "capa": null,
-   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/story.png",
-   "descritivo": "As faturas com NIF de compras do dia a dia podem dar uma dedução no IRS: as despesas gerais familiares.\n\n1. A regra\nÀ coleta do IRS deduz-se 35% do valor suportado por qualquer membro do agregado familiar, em faturas comunicadas à Autoridade Tributária e Aduaneira (AT). Ficam de fora as faturas dos setores previstos nos artigos 78.º-C a 78.º-E do Código do IRS (os das deduções de saúde, de formação e educação e de encargos com imóveis).\n\n2. O exemplo (valores simples, um só sujeito passivo)\n500 € em faturas × 35% = 175 € de dedução.\n\n3. O limite\nO limite é de 250 € por sujeito passivo. Com 800 € em faturas, 35% dá 280 €, mas a dedução fica nos 250 €. Nas famílias monoparentais, a percentagem é de 45%, com limite de 335 €.\n\n4. O NIF e as datas\nA dedução conta no ano em que as faturas são emitidas. Peça o NIF na fatura; sem ele, pode comunicá-la pelo código QR ou pelo código único de documento. A AT calcula o valor com as faturas comunicadas até ao fim de fevereiro do ano seguinte, mostra-o no Portal das Finanças até 15 de março e aceita reclamações até 31 de março (para as faturas de 2026, em 2027). Se for sujeito passivo de IVA, só contam as compras feitas fora da sua atividade empresarial ou profissional.\n\nGuarde para conferir o valor em março.\n#IRS #deducoes #efatura #financaspessoais",
-   "texto_alternativo": [
-    "Fundo azul com a frase \"Em regra, 35% do valor das faturas comunicadas à AT deduz-se à coleta do IRS\" e um talão com nove quadrados de um NIF e uma seta para um quadrado âmbar com 35%.",
-    "Fundo azul com a frase \"Exemplo: 500 € em faturas dão 175 € de dedução\" e três talões com 500 € e uma seta \"× 35%\" para uma moeda âmbar com 175 €.",
-    "Fundo azul com a frase \"O limite é de 250 € por sujeito passivo. 800 € em faturas dão 280 €, mas a dedução fica em 250 €\" e um frasco cheio até uma linha âmbar de 250 €, com 280 € acima e gotas de 30 € a cair por fora do frasco.",
-    "Fundo azul com a frase \"Nas famílias monoparentais, a dedução é de 45%, com limite de 335 €\" e um adulto de mão dada com uma criança ao lado de um talão com 45% a âmbar e \"até 335 €\" por baixo.",
-    "Fundo azul com a frase \"Peça o NIF na fatura. Sem NIF, pode comunicá-la pelo código QR ou pelo código único\" e um talão com um código QR e uma seta para um telemóvel com um visto âmbar.",
-    "Fundo azul com a frase \"A AT mostra o valor até 15 de março de 2027. Pode reclamar até 31 de março de 2027\" e duas folhas de calendário de março lado a lado, com o 15 rodeado a âmbar."
-   ],
-   "story_texto": "quiz: Qual é o limite da dedução das despesas gerais familiares? | 100 € / 250 € por sujeito passivo (certa) / 400 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  "data": "2026-12-09",
+  "serie": "aprender",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "aprovada",
+  "enviado_em": "2026-12-08T19:01:17Z",
+  "tentativas": 1,
+  "opcao_aprovada": "A",
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": "2026-12-08T20:16:26.574Z",
+  "opcoes": {
+    "A": {
+      "tema": "Dedução das despesas gerais familiares no IRS (art. 78.º-B do CIRS): 35%, limite 250 € por sujeito passivo",
+      "formato": "carrossel de 6 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_5.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/slide_6.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-09/story.png",
+      "descritivo": "As faturas com NIF de compras do dia a dia podem dar uma dedução no IRS: as despesas gerais familiares.\n\n1. A regra\nÀ coleta do IRS deduz-se 35% do valor suportado por qualquer membro do agregado familiar, em faturas comunicadas à Autoridade Tributária e Aduaneira (AT). Ficam de fora as faturas dos setores previstos nos artigos 78.º-C a 78.º-E do Código do IRS (os das deduções de saúde, de formação e educação e de encargos com imóveis).\n\n2. O exemplo (valores simples, um só sujeito passivo)\n500 € em faturas × 35% = 175 € de dedução.\n\n3. O limite\nO limite é de 250 € por sujeito passivo. Com 800 € em faturas, 35% dá 280 €, mas a dedução fica nos 250 €. Nas famílias monoparentais, a percentagem é de 45%, com limite de 335 €.\n\n4. O NIF e as datas\nA dedução conta no ano em que as faturas são emitidas. Peça o NIF na fatura; sem ele, pode comunicá-la pelo código QR ou pelo código único de documento. A AT calcula o valor com as faturas comunicadas até ao fim de fevereiro do ano seguinte, mostra-o no Portal das Finanças até 15 de março e aceita reclamações até 31 de março (para as faturas de 2026, em 2027). Se for sujeito passivo de IVA, só contam as compras feitas fora da sua atividade empresarial ou profissional.\n\nGuarde para conferir o valor em março.\n#IRS #deducoes #efatura #financaspessoais",
+      "texto_alternativo": [
+        "Fundo azul com a frase \"Em regra, 35% do valor das faturas comunicadas à AT deduz-se à coleta do IRS\" e um talão com nove quadrados de um NIF e uma seta para um quadrado âmbar com 35%.",
+        "Fundo azul com a frase \"Exemplo: 500 € em faturas dão 175 € de dedução\" e três talões com 500 € e uma seta \"× 35%\" para uma moeda âmbar com 175 €.",
+        "Fundo azul com a frase \"O limite é de 250 € por sujeito passivo. 800 € em faturas dão 280 €, mas a dedução fica em 250 €\" e um frasco cheio até uma linha âmbar de 250 €, com 280 € acima e gotas de 30 € a cair por fora do frasco.",
+        "Fundo azul com a frase \"Nas famílias monoparentais, a dedução é de 45%, com limite de 335 €\" e um adulto de mão dada com uma criança ao lado de um talão com 45% a âmbar e \"até 335 €\" por baixo.",
+        "Fundo azul com a frase \"Peça o NIF na fatura. Sem NIF, pode comunicá-la pelo código QR ou pelo código único\" e um talão com um código QR e uma seta para um telemóvel com um visto âmbar.",
+        "Fundo azul com a frase \"A AT mostra o valor até 15 de março de 2027. Pode reclamar até 31 de março de 2027\" e duas folhas de calendário de março lado a lado, com o 15 rodeado a âmbar."
+      ],
+      "story_texto": "quiz: Qual é o limite da dedução das despesas gerais familiares? | 100 € / 250 € por sujeito passivo (certa) / 400 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
   }
- }
 }
