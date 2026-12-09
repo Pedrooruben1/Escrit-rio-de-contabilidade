@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-10",
+ "serie": "story",
+ "fundo": "branco",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Quiz: prazo para reclamar do cálculo da dedução das despesas gerais familiares (até 31 de março do ano seguinte, art. 78.º-B, n.º 7, do Código do IRS)",
+   "formato": "Só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-10/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "quiz: Até que dia pode reclamar do cálculo da dedução das despesas gerais? | fim de fevereiro / 15 de março / 31 de março (certa). As três datas vêm do artigo: a AT apura a dedução com as faturas que lhe forem comunicadas, por via eletrónica, até ao fim de fevereiro do ano seguinte; a AT disponibiliza o montante até 15 de março; a reclamação pode ser feita até 31 de março (para as faturas de 2026, em 2027). (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  }
+ }
+}
