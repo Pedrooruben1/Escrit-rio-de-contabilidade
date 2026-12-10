@@ -1,0 +1,32 @@
+Proposta para sexta-feira, 11/12/2026 · Reel (Aprender)
+
+Recomendação: Publicação + story, porque é o dia do Reel da grelha e a TAEG explica-se bem em passos: os custos juntam-se aos juros, um a um.
+
+Tema: TAN e TAEG: o que a TAEG inclui e como se usa para comparar créditos (reaproveitada de 20/11, com desenho novo)
+Porquê este tema: a TAN é só a taxa de juro aplicada ao empréstimo; a TAEG inclui também comissões, impostos e seguros obrigatórios, e é o indicador mais adequado para comparar propostas com o mesmo montante e prazo. Continua útil daqui a um ano.
+Formato: Reel de 21 segundos (5 cenas) com capa
+Fundo: branco, texto azul e destaque em âmbar
+Publicar às: sexta, 11/12, às 13h00
+Vídeo:
+Cena 1: "O crédito mais barato nem sempre é o da prestação mais baixa." Um contrato desenha-se linha a linha, uma moeda pequena com € cai sobre ele e aparece um ponto de interrogação a âmbar.
+Cena 2: "A TAN é a taxa de juro aplicada ao empréstimo." Desenha-se um bloco com "TAN" e uma moeda a âmbar com % desce até ficar por cima dele.
+Cena 3: "A TAEG inclui os juros e outros custos do crédito." Sobre um bloco "juros" caem, um de cada vez, um recibo ("comissões"), um selo ("impostos") e um guarda-chuva ("seguros"), cada um com a sua palavra; uma chaveta a âmbar junta tudo com "TAEG".
+Cena 4: "Para comparar, use o mesmo montante e prazo nas simulações." Duas propostas lado a lado, cada uma com a mesma moeda com € e o mesmo calendário; entre elas desenha-se um sinal de igual a âmbar.
+Cena 5: "Mesmo montante e prazo: TAEG mais baixa, menor custo do crédito." Duas barras de TAEG com %, numa linha; a mais baixa desenha-se a âmbar e ganha um visto.
+Vídeo (ficheiro): https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/video.mp4
+
+Descritivo para o Instagram:
+Veja a diferença entre TAN e TAEG e qual usar para comparar propostas de crédito.
+A TAN (taxa anual nominal) é a taxa de juro aplicada ao empréstimo, mas não reflete todos os encargos da operação.
+A TAEG (taxa anual de encargos efetiva global) inclui os juros e outros custos, como comissões, impostos e seguros obrigatórios.
+Com o mesmo montante e o mesmo prazo, quanto mais baixa for a TAEG, menor é o custo do crédito. Uma prestação baixa, por si só, não quer dizer que seja a opção mais económica.
+Guarde para a próxima simulação de crédito.
+
+#TAEG #credito #creditopessoal #financaspessoais
+
+Texto alternativo:
+Vídeo desenhado à mão em fundo branco: os juros aparecem como um bloco e a TAEG como esse bloco com comissões, impostos e seguros por cima. No fim, duas barras de TAEG para o mesmo montante e prazo, com a mais baixa marcada com um visto.
+
+Story: sondagem: Para comparar créditos, olha-se para a TAN ou para a TAEG? | TAN / TAEG (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte: https://www.deco.proteste.pt/dinheiro/credito-pessoal/dicas/como-escolher-melhor-credito-pessoal-2026
