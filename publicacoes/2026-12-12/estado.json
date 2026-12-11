@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-12",
+  "serie": "curiosidade",
+  "fundo": "azul",
+  "publicar_as": "18:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "A história dos recibos verdes: do recibo verde eletrónico de 2010 à fatura-recibo",
+      "formato": "carrossel de 8 imagens (história)",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_5.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_6.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_7.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/slide_8.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-12/story.png",
+      "descritivo": "Para quem passa recibos verdes: de onde vem o documento que hoje se emite no Portal das Finanças.\n\nA 29 de novembro de 2010, a Portaria n.º 879-A/2010 aprovou os modelos oficiais do chamado recibo verde eletrónico.\n\nA partir de 1 de janeiro de 2013, as regras de faturação do IVA deixaram de permitir emitir outro documento que não a fatura por um serviço. Por isso, a Portaria n.º 426-B/2012 substituiu os modelos de 2010 pelos de fatura-recibo, emitidos obrigatoriamente no Portal das Finanças, que ficavam disponíveis para consulta durante dez anos.\n\nEm 2016, a Portaria n.º 338/2015 trouxe modelos de fatura, de recibo e de fatura-recibo, e a consulta passou a doze anos.\n\nHoje, no Portal das Finanças, se o pagamento é recebido no momento, passa-se fatura-recibo; se ainda não foi, passa-se a fatura e, depois do pagamento, o recibo.\n\nEnvie a quem passa recibos verdes.\n\n#recibosverdes #trabalhadoresindependentes #faturarecibo #portaldasfinancas",
+      "texto_alternativo": [
+        "Um recibo de papel com uma seta pontilhada para um portátil, onde aparece o mesmo recibo em destaque, e o texto: Em 2010, uma portaria aprovou os modelos oficiais do recibo verde eletrónico.",
+        "Uma folha de calendário com o 29 rodeado e um pequeno recibo ao lado, e o texto: Saiu no Diário da República a 29 de novembro de 2010, com o n.º 879-A/2010.",
+        "Um documento riscado com um X ao lado de uma fatura marcada com F e um visto, e o texto: A partir de 2013, as regras do IVA só permitem emitir fatura por um bem ou serviço.",
+        "Um recibo com 2010 por baixo e uma seta para um documento FR em destaque com 2013, e o texto: Por isso, a 1 de janeiro de 2013, os modelos de 2010 dão lugar à fatura-recibo.",
+        "Um ecrã com três recibos e o número 10 num círculo, e o texto: Até 2015, ficava no Portal das Finanças para consulta do emissor e do cliente durante dez anos.",
+        "Três documentos F, R e FR e o número 12 num círculo, e o texto: Em 2016 chegaram modelos novos de fatura, recibo e fatura-recibo, e a consulta passou a doze anos.",
+        "Uma fatura com uma seta para uma moeda de euro e outra seta para um recibo em destaque, e o texto: Hoje, no Portal, se o cliente ainda não pagou, passa-se a fatura e, depois, o recibo.",
+        "Uma barra de pesquisa com uma lupa e um recibo ao lado, e o texto: O nome ficou: no Portal das Finanças pode pesquisar-se por recibo verde."
+      ],
+      "story_texto": "quiz: Em que ano se começou a emitir a fatura-recibo? | 2010; 2013 (certa); 2016 (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
