@@ -1,32 +1,32 @@
 {
- "data": "2026-12-11",
- "serie": "reel",
- "fundo": "branco",
- "publicar_as": "13:00",
- "proposta": 1,
- "estado": "pendente",
- "enviado_em": "2026-12-10T19:00:38Z",
- "tentativas": 1,
- "opcao_aprovada": null,
- "publicar_video": false,
- "media_id": null,
- "permalink": null,
- "ultima_resposta": null,
- "opcoes": {
-  "A": {
-   "tema": "TAN e TAEG: o que a TAEG inclui e como se usa para comparar créditos (reaproveitada de 20/11, com desenho novo)",
-   "formato": "Reel",
-   "imagens": [
-    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/capa.png"
-   ],
-   "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/video.mp4",
-   "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/capa.png",
-   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/story.png",
-   "descritivo": "Veja a diferença entre TAN e TAEG e qual usar para comparar propostas de crédito.\nA TAN (taxa anual nominal) é a taxa de juro aplicada ao empréstimo, mas não reflete todos os encargos da operação.\nA TAEG (taxa anual de encargos efetiva global) inclui os juros e outros custos, como comissões, impostos e seguros obrigatórios.\nCom o mesmo montante e o mesmo prazo, quanto mais baixa for a TAEG, menor é o custo do crédito. Uma prestação baixa, por si só, não quer dizer que seja a opção mais económica.\nGuarde para a próxima simulação de crédito.\n\n#TAEG #credito #creditopessoal #financaspessoais",
-   "texto_alternativo": [
-    "Vídeo desenhado à mão em fundo branco: os juros aparecem como um bloco e a TAEG como esse bloco com comissões, impostos e seguros por cima. No fim, duas barras de TAEG para o mesmo montante e prazo, com a mais baixa marcada com um visto."
-   ],
-   "story_texto": "sondagem: Para comparar créditos, olha-se para a TAN ou para a TAEG? | TAN / TAEG (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+  "data": "2026-12-11",
+  "serie": "reel",
+  "fundo": "branco",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "aprovada",
+  "enviado_em": "2026-12-10T19:00:38Z",
+  "tentativas": 1,
+  "opcao_aprovada": "A",
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": "2026-12-11T08:54:15.528Z",
+  "opcoes": {
+    "A": {
+      "tema": "TAN e TAEG: o que a TAEG inclui e como se usa para comparar créditos (reaproveitada de 20/11, com desenho novo)",
+      "formato": "Reel",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/capa.png"
+      ],
+      "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/video.mp4",
+      "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/capa.png",
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-11/story.png",
+      "descritivo": "Veja a diferença entre TAN e TAEG e qual usar para comparar propostas de crédito.\nA TAN (taxa anual nominal) é a taxa de juro aplicada ao empréstimo, mas não reflete todos os encargos da operação.\nA TAEG (taxa anual de encargos efetiva global) inclui os juros e outros custos, como comissões, impostos e seguros obrigatórios.\nCom o mesmo montante e o mesmo prazo, quanto mais baixa for a TAEG, menor é o custo do crédito. Uma prestação baixa, por si só, não quer dizer que seja a opção mais económica.\nGuarde para a próxima simulação de crédito.\n\n#TAEG #credito #creditopessoal #financaspessoais",
+      "texto_alternativo": [
+        "Vídeo desenhado à mão em fundo branco: os juros aparecem como um bloco e a TAEG como esse bloco com comissões, impostos e seguros por cima. No fim, duas barras de TAEG para o mesmo montante e prazo, com a mais baixa marcada com um visto."
+      ],
+      "story_texto": "sondagem: Para comparar créditos, olha-se para a TAN ou para a TAEG? | TAN / TAEG (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
   }
- }
 }
