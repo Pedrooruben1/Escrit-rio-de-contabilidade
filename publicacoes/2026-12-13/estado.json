@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-13",
+ "serie": "story",
+ "fundo": "azul",
+ "publicar_as": "18:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Quiz: que documento se passa no Portal das Finanças quando o cliente paga no momento da emissão (fatura-recibo)",
+   "formato": "Só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-13/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "quiz: O cliente paga no momento da emissão. Que documento se passa? | Fatura / Recibo / Fatura-recibo (certa)"
+  }
+ }
+}

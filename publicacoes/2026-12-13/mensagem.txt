@@ -1,0 +1,12 @@
+Proposta para domingo, 13/12/2026 · Só story
+
+Recomendação: Só story, porque ao domingo a grelha tem só story e não encontrei notícia que mude alguma coisa para as pessoas.
+
+Tema: Quiz sobre que documento se passa no Portal das Finanças quando o cliente paga no momento, ligado ao carrossel dos recibos verdes de sábado.
+Porquê este tema: O guia do gov.pt para trabalhadores independentes diz que se passa fatura-recibo quando se recebe o pagamento no momento da emissão, fatura quando ainda não se recebeu o pagamento e, depois do pagamento dessa fatura, o recibo. É a parte prática da história contada no carrossel. Nota: o gov.pt usa uma vez "recibo-fatura", mas no resto da página, e no passo em que se escolhe o documento, escreve "fatura-recibo", o termo usado no story e no carrossel.
+Fundo: azul, com texto creme e destaque em âmbar
+Publicar às: story à mão no domingo, 13/12, à hora que quiserem
+
+Story: quiz: O cliente paga no momento da emissão. Que documento se passa? | Fatura / Recibo / Fatura-recibo (certa). Segundo o gov.pt, passa-se fatura-recibo quando se recebe o pagamento no momento da emissão; a fatura passa-se quando ainda não se recebeu o pagamento e o recibo depois de a fatura ser paga. (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte: https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/obrigacoes-fiscais-e-pagamentos-impostos-e-contribuicoes
