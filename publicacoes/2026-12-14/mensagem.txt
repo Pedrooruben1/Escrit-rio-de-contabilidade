@@ -29,4 +29,4 @@ Story: quiz: Até que dia paga o trabalhador independente as contribuições? | 
 Fonte:
 https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/calendario_fiscal/Documents/Obrigacoes_pagamento.pdf
 https://www.gov.pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-trabalhador-independente
-Calendário do site: não acrescentei prazos de janeiro, porque a agenda fiscal publicada no Portal das Finanças ainda é a de 2026 (a página da agenda fiscal só tem a de 2026). O calendário do site vai até 31/12.
+Calendário do site: não acrescentei prazos de janeiro, porque a página da agenda fiscal do Portal das Finanças só tem a de 2026. O calendário do site vai até 31/12.
