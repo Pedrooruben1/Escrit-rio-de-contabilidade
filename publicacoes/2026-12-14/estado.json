@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-14",
+ "serie": "prazos",
+ "fundo": "azul",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "pendente",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Prazos da semana de 14 a 20/12: 3.º pagamento por conta do IRC (15/12) e contribuições dos trabalhadores independentes à Segurança Social (até 20/12)",
+   "formato": "imagem única",
+   "imagens": [
+    "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-14/slide_1.png"
+   ],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-14/story.png",
+   "descritivo": "Esta semana há prazos para empresas com IRC e para trabalhadores independentes.\n\nAté terça, 15 de dezembro: as entidades residentes que exercem, a título principal, atividade comercial, industrial ou agrícola, e os não residentes com estabelecimento estável, com período de tributação igual ao ano civil, fazem, em regra, o terceiro pagamento por conta do IRC (Imposto sobre o Rendimento das Pessoas Coletivas). No mesmo dia acaba o prazo do terceiro pagamento adicional por conta da derrama estadual, para as mesmas entidades que tiveram no ano anterior lucro tributável superior a 1 500 000 €.\n\nAté 20 de dezembro: em regra, o trabalhador independente paga as contribuições à Segurança Social relativas a novembro. Este pagamento faz-se entre o dia 10 e o dia 20 de cada mês.\n\nNa segunda seguinte, 21 de dezembro, acaba o prazo do terceiro pagamento por conta do IRS dos titulares de rendimentos da categoria B que tenham pagamentos por conta a fazer.\n\nEnvie a quem trata dos impostos e das contribuições.\n#prazosfiscais #irc #segurancasocial #trabalhadoresindependentes #empresas",
+   "texto_alternativo": [
+    "Fundo azul com a frase \"Esta semana: 3.º pagamento por conta do IRC até 15/12 e contribuições dos independentes até 20/12\". Por baixo, uma linha âmbar com sete marcas, uma por dia da semana, um edifício com bandeira e a sigla IRC no dia 15 e uma figura com uma moeda de euro no dia 20."
+   ],
+   "story_texto": "quiz: Até que dia paga o trabalhador independente as contribuições? | Dia 8 / Dia 20 (certa) / Dia 30"
+  }
+ }
+}
