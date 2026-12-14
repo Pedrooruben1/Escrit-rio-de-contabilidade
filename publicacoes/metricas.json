@@ -89,5 +89,33 @@
     "comentarios": 0
    }
   ]
+ },
+ {
+  "semana": "2026-12-07 a 2026-12-13",
+  "data": "2026-12-14",
+  "seguidores": 13,
+  "publicacoes": [
+   {
+    "id": "18139535842708857",
+    "data": "2026-12-07",
+    "serie": "prazos",
+    "gostos": 2,
+    "comentarios": 0
+   },
+   {
+    "id": "17959782999031568",
+    "data": "2026-12-09",
+    "serie": "aprender",
+    "gostos": 2,
+    "comentarios": 0
+   },
+   {
+    "id": "18004546674031286",
+    "data": "2026-12-11",
+    "serie": "reel",
+    "gostos": 1,
+    "comentarios": 0
+   }
+  ]
  }
 ]
