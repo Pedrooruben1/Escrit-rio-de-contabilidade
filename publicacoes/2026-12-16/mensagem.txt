@@ -1,0 +1,50 @@
+Proposta para quarta-feira, 16/12/2026 · Aprender
+
+Recomendação: Publicação + story, porque à quarta a grelha tem o carrossel Aprender e o regime de isenção do IVA tem um limite em euros fácil de mostrar com um exemplo.
+
+Tema: Regime de isenção do IVA (artigo 53.º do Código do IVA): limite de 15 000 € de volume de negócios no ano anterior e o que acontece quando é ultrapassado.
+Porquê este tema: Desde o Decreto-Lei n.º 35/2025, o artigo 53.º isenta de IVA quem tem sede ou domicílio em Portugal, não faz exportações e não passou 15 000 € de volume de negócios em território nacional no ano civil anterior. Interessa a quem começa a passar faturas e a quem está perto do limite no fim do ano.
+Formato: carrossel de 6 imagens
+Fundo: azul, com texto creme e destaque em âmbar
+Publicar às: quarta, 16/12, às 13h00
+Texto da imagem:
+Imagem 1: Até 15 000 € de volume de negócios no ano anterior, pode haver isenção de IVA.
+Imagem 2: Outras condições: sede ou domicílio em Portugal e sem exportações nem atividades conexas.
+Imagem 3: A fatura leva a menção IVA - regime de isenção.
+Imagem 4: Nas operações isentas, não deduz o IVA das compras.
+Imagem 5: Exemplo: 17 000 € de volume de negócios num ano. IVA a partir de 1 de janeiro seguinte.
+Imagem 6: Se no próprio ano passar 18 750 € (15 000 € + 25%), o IVA é devido a partir desse momento.
+
+Descritivo para o Instagram:
+Para quem passa faturas e quer saber até onde vai a isenção de IVA do artigo 53.º.
+
+O Código do IVA isenta, em regra, os sujeitos passivos com sede ou domicílio em Portugal que não fazem exportações nem atividades conexas e que, no ano civil anterior, não passaram 15 000 € de volume de negócios em território nacional (valores sem IVA). No início de atividade conta o volume de negócios estimado para esse ano. O regime não se aplica a quem pratica uma só operação tributável (ato isolado).
+
+Nas faturas, quem está neste regime escreve sempre "IVA - regime de isenção". Nas operações abrangidas não tem direito a deduzir o IVA das compras.
+
+Exemplo (simplificado: só vendas em Portugal, sem exportações nem venda de bens de investimento):
+1. Limite com mais 25%: 15 000 € × 1,25 = 18 750 €.
+2. Um ano com 17 000 €: passa os 15 000 € mas não os 18 750 €. Deixa a isenção e o IVA é devido a partir de 1 de janeiro do ano seguinte.
+3. Um ano em que, nesse mesmo ano, passa os 18 750 €: o IVA é devido a partir do momento em que esse valor é ultrapassado.
+A declaração de alterações entrega-se em 15 dias úteis, a contar do fim do ano (passo 2) ou do momento em que passa os 18 750 € (passo 3).
+
+Guarde para rever as contas antes de janeiro.
+#iva #trabalhadoresindependentes #faturacao #contabilidade
+
+Texto alternativo:
+Imagem 1: Fundo azul com a frase "Até 15 000 € de volume de negócios no ano anterior, pode haver isenção de IVA". Por baixo, uma barra com 12 000 € antes de uma linha âmbar tracejada com 15 000 €.
+Imagem 2: Frase "Outras condições: sede ou domicílio em Portugal e sem exportações nem atividades conexas". Por baixo, uma casa com um visto e uma caixa com uma seta para fora riscada a âmbar.
+Imagem 3: Frase "A fatura leva a menção IVA - regime de isenção". Por baixo, uma fatura com linhas e um carimbo âmbar com a palavra IVA riscada.
+Imagem 4: Frase "Nas operações isentas, não deduz o IVA das compras". Por baixo, um talão com IVA e uma seta para uma pessoa, riscada a âmbar.
+Imagem 5: Frase "Exemplo: 17 000 € de volume de negócios num ano. IVA a partir de 1 de janeiro seguinte". Por baixo, uma barra de 17 000 € que passa a linha dos 15 000 € e fica antes da dos 18 750 €, e uma folha de calendário âmbar com 1/1.
+Imagem 6: Frase "Se no próprio ano passar 18 750 € (15 000 € + 25%), o IVA é devido a partir desse momento". Por baixo, uma barra de 20 000 € que passa as linhas dos 15 000 € e dos 18 750 €, com um círculo âmbar no ponto dos 18 750 €.
+
+Story: quiz: Qual é o limite da isenção de IVA do artigo 53.º? | 10 000 € / 15 000 € (certa) / 20 000 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte:
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva52b.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva57.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva58.aspx
+https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/pages/faqs-00720.aspx
+Conta verificada: 15 000 × 25% = 3 750; 15 000 + 3 750 = 18 750; 15 000 × 1,25 = 18 750
