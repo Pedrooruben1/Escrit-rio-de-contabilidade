@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-17",
+ "serie": "story",
+ "fundo": "azul",
+ "publicar_as": "13:00",
+ "proposta": 1,
+ "estado": "so_story",
+ "enviado_em": null,
+ "tentativas": 0,
+ "opcao_aprovada": null,
+ "publicar_video": false,
+ "media_id": null,
+ "permalink": null,
+ "ultima_resposta": null,
+ "opcoes": {
+  "A": {
+   "tema": "Quiz sobre a menção obrigatória nas faturas de quem está no regime de isenção do artigo 53.º do Código do IVA",
+   "formato": "só story",
+   "imagens": [],
+   "video": null,
+   "capa": null,
+   "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-17/story.png",
+   "descritivo": "",
+   "texto_alternativo": [],
+   "story_texto": "quiz: Que menção leva a fatura de quem tem isenção de IVA do artigo 53.º? | Sem IVA / IVA incluído / IVA - regime de isenção (certa)"
+  }
+ }
+}
