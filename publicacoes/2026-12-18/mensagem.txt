@@ -1,0 +1,35 @@
+Proposta para sexta-feira, 18/12/2026 · Reel
+
+Recomendação: Publicação + story, porque é sexta e o Reel da semana cabe num processo com passos e um prazo mensal.
+
+Tema: Comunicação dos elementos das faturas à AT: três vias e prazo até ao dia 5 do mês seguinte
+Porquê este tema: é uma obrigação de todos os meses para quem está sujeito às regras de faturação em Portugal e pratica operações sujeitas a IVA (artigo 3.º do Decreto-Lei n.º 198/2012), e as faturas de dezembro comunicam-se até 5 de janeiro. Liga-se à série desta semana sobre faturas e IVA.
+Formato: Reel de 21 segundos (5 cenas)
+Capa: "Faturas: comunicar à AT até ao dia 5 do mês seguinte."
+Fundo: azul, texto creme e destaque em âmbar
+Publicar às: sexta, 18/12, às 13h00
+Vídeo:
+Cena 1 (4 s): "Os elementos de cada fatura seguem para a AT." Desenha-se uma fatura com €, depois um edifício com colunas e AT, e uma seta âmbar liga os dois.
+Cena 2 (4 s): "Três vias: em tempo real, ficheiro SAF-T ou Portal." Aparecem um relógio, uma folha SAF-T e um ecrã; três linhas ligam-nos ao edifício, com o telhado a âmbar.
+Cena 3 (4 s): "O prazo é o dia 5 do mês seguinte ao da emissão." Desenha-se uma folha de calendário, aparece o 5 e um círculo âmbar rodeia-o.
+Cena 4 (4 s): "Mês sem documentos emitidos também se comunica no Portal." Uma caixa de documentos vazia com um 0 e, ao lado, um ecrã onde se desenha um visto âmbar.
+Cena 5 (5 s): "Faturas de dezembro: comunicar até 5 de janeiro." Duas faturas com DEZ, uma seta e uma folha de calendário JAN com o 5 rodeado a âmbar.
+Vídeo (ficheiro): https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-18/video.mp4
+
+Descritivo para o Instagram:
+Em regra, quem fatura comunica à Autoridade Tributária e Aduaneira (AT) os elementos das faturas até ao dia 5 do mês seguinte.
+As faturas de dezembro, por exemplo, comunicam-se até 5 de janeiro.
+A obrigação é de quem está sujeito às regras de faturação em Portugal e pratica operações sujeitas a IVA, e abrange também os recibos.
+Há três vias: transmissão eletrónica em tempo real, envio do ficheiro SAF-T (PT), que é um ficheiro normalizado de dados, ou inserção direta no Portal das Finanças.
+Quem está obrigado a produzir o ficheiro SAF-T (PT) só pode usar uma das duas primeiras.
+Num mês sem documentos emitidos (nem faturas nem recibos), comunica-se esse facto à AT no Portal das Finanças, no mesmo prazo.
+Guarde para não falhar o próximo dia 5.
+
+#faturacao #SAFT #IVA #empresas #recibosverdes
+
+Texto alternativo:
+Vídeo desenhado à mão em fundo azul: uma fatura segue com uma seta para um edifício da AT por três vias (relógio, ficheiro SAF-T e ecrã). Depois, um calendário com o dia 5 rodeado a âmbar, uma caixa vazia com um visto no ecrã para o mês sem documentos e o exemplo das faturas de dezembro até 5 de janeiro.
+
+Story: quiz: Mês sem faturas nem recibos: é preciso comunicar à AT? | Sim / Não; resposta certa: Sim, comunica-se esse facto no Portal das Finanças até ao dia 5 do mês seguinte (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Decreto-Lei%20n%20_198_2012_24_08.pdf (Decreto-Lei n.º 198/2012, artigo 3.º, n.os 1, 2, 3, 9, 10 e 11, redação consolidada)
