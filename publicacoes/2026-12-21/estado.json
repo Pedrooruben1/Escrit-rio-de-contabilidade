@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-21",
+  "serie": "prazos",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Prazos da semana de 21 a 27/12: declaração do IVA mensal de outubro, entrega das retenções na fonte de novembro e 3.º pagamento por conta do IRS da categoria B (até 21/12); contribuições de novembro das entidades empregadoras à Segurança Social (até 25/12).",
+      "formato": "carrossel de 4 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-21/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-21/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-21/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-21/slide_4.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-21/story.png",
+      "descritivo": "Esta semana há prazos do IVA, do IRS, do IRC e da Segurança Social.\n\nAté segunda, 21 de dezembro:\n1. Os sujeitos passivos do regime normal mensal do IVA enviam a declaração periódica relativa às operações de outubro.\n2. Quem fez retenções na fonte de IRS ou de IRC (Imposto sobre o Rendimento das Pessoas Coletivas) em novembro entrega ao Estado as importâncias retidas.\n3. Os titulares de rendimentos da categoria B fazem o terceiro pagamento por conta do IRS.\nNo mesmo dia acabam outros prazos, como a declaração recapitulativa do IVA e a entrega do Imposto do Selo liquidado em novembro.\n\nAté 25 de dezembro: as entidades empregadoras pagam as contribuições para a Segurança Social relativas a novembro. Este pagamento faz-se entre o dia 10 e o dia 25 de cada mês e inclui a parte da entidade empregadora e, em regra, os 11% da remuneração dos trabalhadores (quotizações).\n\nEnvie a quem trata das contas de um negócio.\n#prazosfiscais #iva #retencaonafonte #segurancasocial #irs",
+      "texto_alternativo": [
+        "Fundo azul com a frase \"Até 21/12: declaração do IVA de outubro, para quem está no regime normal mensal\". Por baixo, uma pasta com a sigla IVA e uma folha âmbar com a palavra OUTUBRO, com uma seta da folha para a pasta.",
+        "Fundo azul com a frase \"Até 21/12: entregar ao Estado as retenções na fonte feitas em novembro\". Por baixo, uma torneira a pingar gotas âmbar para um balde com NOV e uma seta âmbar do balde para um edifício de colunas.",
+        "Fundo azul com a frase \"Até 21/12: 3.º pagamento por conta do IRS de quem tem rendimentos da categoria B\". Por baixo, uma barra com três partes, as duas primeiras com um visto e a terceira a âmbar com 3.º.",
+        "Fundo azul com a frase \"Até 25/12: contribuições de novembro à Segurança Social das entidades empregadoras\". Por baixo, um edifício de empresa, uma moeda âmbar com o símbolo do euro e uma seta âmbar para uma folha de calendário com o 25 rodeado."
+      ],
+      "story_texto": "quiz: Até que dia paga a entidade empregadora as contribuições? | Dia 10 / Dia 20 / Dia 25 (certa)"
+    }
+  }
+}
