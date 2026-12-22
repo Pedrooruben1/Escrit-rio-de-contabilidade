@@ -1,0 +1,59 @@
+Proposta para quarta-feira, 23/12/2026 · Aprender
+
+Recomendação: Publicação + story, porque à quarta a grelha tem o carrossel Aprender e a depreciação explica-se bem com um exemplo de contas simples.
+
+Tema: Depreciação: como o custo de um equipamento da empresa entra nos gastos ao longo dos anos (exemplo de uma impressora de 1 500 €)
+Porquê este tema: ajuda a perceber porque é que uma compra feita no fim do ano pode não contar toda como gasto desse ano. No IRC, a depreciação só conta, em regra, depois de o bem entrar em funcionamento, e os bens até 1 000 € podem ser depreciados num só período.
+Formato: carrossel de 6 imagens
+Fundo: azul, com texto creme e destaque em âmbar
+Publicar às: quarta, 23/12, às 13h00
+Texto da imagem:
+Imagem 1: Uma impressora de 1 500 €: em regra, o gasto reparte-se por vários anos.
+Imagem 2: O IRC aceita uma taxa máxima por ano. Exemplo da AT, para uma impressora: 20%.
+Imagem 3: 1 500 € × 20% = 300 € por ano. Ao fim de cinco anos: 1 500 €.
+Imagem 4: Guardado na caixa, o bem ainda não conta. Em regra, conta quando entra em uso.
+Imagem 5: Em uso desde outubro? Pode contar só três meses: 300 € × 3/12 = 75 €.
+Imagem 6: Bens até 1 000 € cada: em regra, o custo pode ser aceite como gasto num só ano.
+
+Descritivo para o Instagram:
+Para empresas que compram equipamento: o custo pode não entrar todo nos gastos do ano da compra.
+
+Chama-se depreciação. O custo de um bem que perde valor com o uso ou com o tempo reparte-se, em regra, pela sua vida útil. No IRC (o imposto sobre o rendimento das empresas) há, em regra, uma taxa máxima por ano, conforme o tipo de bem. Numa ficha de 2019, sobre um caso concreto, a Autoridade Tributária (AT) admitiu a taxa máxima de 20% para uma impressora nova.
+
+Exemplo simplificado (impressora nova, método da linha reta, taxa máxima, sem valor residual, 1 500 € sem IVA, que a empresa deduz):
+1. Quota de um ano: 1 500 € × 20% = 300 €.
+2. Cinco anos: 300 € × 5 = 1 500 €.
+3. Em uso desde outubro: a empresa pode contar os 300 € inteiros nesse ano ou só três meses, 300 € × 3/12 = 75 €. Se contar só os três meses, seguem-se quatro anos de 300 € e ficam 225 € para o sexto ano.
+
+A depreciação só é aceite, em regra, depois de o bem entrar em funcionamento, e tem de estar contabilizada como gasto nesse ano ou em anos anteriores.
+
+Os bens com custo unitário até 1 000 € podem ser depreciados num só período, exceto se fizerem parte de um conjunto que deva ser depreciado como um todo.
+
+Envie a quem vai comprar equipamento para a empresa.
+#depreciacao #irc #empresas #contabilidade
+
+Texto alternativo:
+Imagem 1: Fundo azul com a frase "Uma impressora de 1 500 €: em regra, o gasto reparte-se por vários anos". Por baixo, uma impressora com o preço e uma seta para cinco folhas de calendário numeradas de 1 a 5, com a palavra anos.
+Imagem 2: Frase "O IRC aceita uma taxa máxima por ano. Exemplo da AT, para uma impressora: 20%". Por baixo, uma impressora com uma seta para cinco tiras iguais de 20%, a primeira a âmbar com a indicação 1 ano.
+Imagem 3: Frase "1 500 € × 20% = 300 € por ano. Ao fim de cinco anos: 1 500 €". Por baixo, cinco blocos de 300 €, do 1.º ao 5.º ano, com uma chaveta âmbar que soma 1 500 €.
+Imagem 4: Frase "Guardado na caixa, o bem ainda não conta. Em regra, conta quando entra em uso". Por baixo, uma caixa fechada com 0 € e uma seta para uma impressora a imprimir, com um visto âmbar.
+Imagem 5: Frase "Em uso desde outubro? Pode contar só três meses: 300 € × 3/12 = 75 €". Por baixo, os doze meses em fila, com outubro, novembro e dezembro a âmbar, e a conta 300 € × 3/12 com uma seta para 75 €.
+Imagem 6: Frase "Bens até 1 000 € cada: em regra, o custo pode ser aceite como gasto num só ano". Por baixo, uma etiqueta de 900 € com uma seta para uma folha de calendário âmbar com "1 ano".
+
+Story: quiz: Até que custo pode, em regra, um bem ser depreciado num só ano? | 500 € / 1 000 € (certa) / 2 000 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte:
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/outros_diplomas/Documents/Dec_Regulamentar25_2009.pdf
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/circ/Documents/I_1572420932019_FICHA_DOUTRINARIA_TAXA_DEPRECIACAO_IMPRESSORA.pdf
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc29.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc31.aspx
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc33.aspx
+Conta verificada: 1 500 × 20% = 300; 300 × 5 = 1 500; 300 × 3/12 = 75; 75 + 4 × 300 = 1 275; 1 500 − 1 275 = 225 (300 × 9/12 = 225)
+Por confirmar: a taxa de 20% vem de uma ficha da AT de 2019 (processo 2093/19). Não consegui abrir a Tabela II do Decreto Regulamentar 25/2009 para a confirmar diretamente.
+
+Para responder:
+sim para publicar quarta às 13h00
+não, para não publicar
+não, seguido do que prefere (por exemplo "não, quero algo sobre IVA para independentes"), para receber outra proposta
+altera, seguido do que mudar (por exemplo "altera, a primeira frase está longa"), para corrigir esta proposta
+ideia, seguido de um tema, para o guardar para outro dia

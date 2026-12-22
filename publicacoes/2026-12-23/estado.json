@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-23",
+  "serie": "aprender",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Depreciação: como o custo de um equipamento da empresa entra nos gastos ao longo dos anos (exemplo de uma impressora de 1 500 €)",
+      "formato": "carrossel de 6 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_5.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/slide_6.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-23/story.png",
+      "descritivo": "Para empresas que compram equipamento: o custo pode não entrar todo nos gastos do ano da compra.\n\nChama-se depreciação. O custo de um bem que perde valor com o uso ou com o tempo reparte-se, em regra, pela sua vida útil. No IRC (o imposto sobre o rendimento das empresas) há, em regra, uma taxa máxima por ano, conforme o tipo de bem. Numa ficha de 2019, sobre um caso concreto, a Autoridade Tributária (AT) admitiu a taxa máxima de 20% para uma impressora nova.\n\nExemplo simplificado (impressora nova, método da linha reta, taxa máxima, sem valor residual, 1 500 € sem IVA, que a empresa deduz):\n1. Quota de um ano: 1 500 € × 20% = 300 €.\n2. Cinco anos: 300 € × 5 = 1 500 €.\n3. Em uso desde outubro: a empresa pode contar os 300 € inteiros nesse ano ou só três meses, 300 € × 3/12 = 75 €. Se contar só os três meses, seguem-se quatro anos de 300 € e ficam 225 € para o sexto ano.\n\nA depreciação só é aceite, em regra, depois de o bem entrar em funcionamento, e tem de estar contabilizada como gasto nesse ano ou em anos anteriores.\n\nOs bens com custo unitário até 1 000 € podem ser depreciados num só período, exceto se fizerem parte de um conjunto que deva ser depreciado como um todo.\n\nEnvie a quem vai comprar equipamento para a empresa.\n#depreciacao #irc #empresas #contabilidade",
+      "texto_alternativo": [
+        "Fundo azul com a frase \"Uma impressora de 1 500 €: em regra, o gasto reparte-se por vários anos\". Por baixo, uma impressora com o preço e uma seta para cinco folhas de calendário numeradas de 1 a 5, com a palavra anos.",
+        "Frase \"O IRC aceita uma taxa máxima por ano. Exemplo da AT, para uma impressora: 20%\". Por baixo, uma impressora com uma seta para cinco tiras iguais de 20%, a primeira a âmbar com a indicação 1 ano.",
+        "Frase \"1 500 € × 20% = 300 € por ano. Ao fim de cinco anos: 1 500 €\". Por baixo, cinco blocos de 300 €, do 1.º ao 5.º ano, com uma chaveta âmbar que soma 1 500 €.",
+        "Frase \"Guardado na caixa, o bem ainda não conta. Em regra, conta quando entra em uso\". Por baixo, uma caixa fechada com 0 € e uma seta para uma impressora a imprimir, com um visto âmbar.",
+        "Frase \"Em uso desde outubro? Pode contar só três meses: 300 € × 3/12 = 75 €\". Por baixo, os doze meses em fila, com outubro, novembro e dezembro a âmbar, e a conta 300 € × 3/12 com uma seta para 75 €.",
+        "Frase \"Bens até 1 000 € cada: em regra, o custo pode ser aceite como gasto num só ano\". Por baixo, uma etiqueta de 900 € com uma seta para uma folha de calendário âmbar com \"1 ano\"."
+      ],
+      "story_texto": "quiz: Até que custo pode, em regra, um bem ser depreciado num só ano? | 500 € / 1 000 € (certa) / 2 000 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
