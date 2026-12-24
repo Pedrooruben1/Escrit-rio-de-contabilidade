@@ -1,0 +1,48 @@
+Proposta para sexta-feira, 25/12/2026 · Reel
+
+Recomendação: Publicação + story, porque é sexta, dia de Reel, e o tema serve em qualquer altura do ano (25/12 é feriado; se preferirem não publicar no Natal, basta responder "não").
+
+Tema: Juros de um depósito a prazo: quanto fica depois do IRS
+Porquê este tema: os juros anunciados pelo banco são ilíquidos e, em regra, o IRS leva 28% antes de chegarem à conta. Com um exemplo de 1000 €, vê-se a conta toda.
+Formato: Reel de 21 segundos (5 cenas)
+Capa: "De 20 € de juros, ficam 14,40 € depois do IRS."
+Fundo: azul, texto creme e destaque em âmbar
+Publicar às: sexta, 25/12, às 13h00
+Vídeo:
+Cena 1 (4 s): "Exemplo: 1000 € num depósito a prazo, a 2% ao ano." Uma moeda cai num vaso, que fica com 1000 € escrito, e aparece uma placa de jardim com 2%.
+Cena 2 (4 s): "Ao fim de um ano, o depósito rende 20 € de juros." Do vaso cresce uma planta que dá um fruto âmbar de 20 €, ao lado de um calendário de 1 ano.
+Cena 3 (4,5 s): "Em regra, o banco retém 28% de IRS: 5,60 € vão para o Estado." Uma fatia âmbar de 5,60 €, com 28% por cima, separa-se do fruto e segue para um edifício com colunas.
+Cena 4 (4 s): "Na conta entram 14,40 € de juros líquidos." O resto do fruto, com 14,40 €, cai num cesto que diz conta.
+Cena 5 (4,5 s): "Em regra, não é preciso declarar estes juros no IRS." Uma seta liga o fruto a uma folha de IRS e é riscada com uma cruz âmbar.
+Vídeo (ficheiro): https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-25/video.mp4
+
+Descritivo para o Instagram:
+Os juros de um depósito a prazo chegam à conta já com o IRS descontado: em regra, 28%.
+Um exemplo com 1000 €, durante um ano, a uma taxa anual de 2% antes de impostos:
+
+1. Juros ilíquidos
+1000 € × 2% = 20 €
+
+2. Retenção na fonte
+20 € × 28% = 5,60 €, que o banco retém e entrega ao Estado
+
+3. Juros líquidos
+20 € − 5,60 € = 14,40 €
+
+O exemplo supõe juros pagos de uma só vez, no fim do ano, por um banco em Portugal a um particular residente em Portugal. Para residentes nos Açores, a taxa é mais baixa.
+Como a taxa é liberatória (o imposto fica pago com a retenção), em regra estes juros não têm de ir à declaração de IRS.
+Um particular residente pode optar por englobá-los, ou seja, somá-los aos outros rendimentos. Nesse caso, tem de englobar todos os rendimentos de capitais (categoria E), e o valor retido conta como pagamento por conta do imposto final.
+Guarde para fazer a conta quando o depósito vencer.
+
+#poupanca #depositoaprazo #IRS #juros #financaspessoais
+
+Texto alternativo:
+Vídeo desenhado à mão em fundo azul: um vaso com 1000 € dá um fruto de 20 € de juros ao fim de um ano. Uma fatia de 5,60 € vai para o Estado, os restantes 14,40 € caem no cesto da conta e uma cruz mostra que, em regra, estes juros não vão à declaração de IRS.
+
+Story: quiz: Juros de 50 €: quanto fica depois de 28% de IRS? | 22 € / 36 € / 45 €; resposta certa: 36 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)
+
+Fonte: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx (Código do IRS, artigo 71.º, n.os 1, 8, 9 e 10)
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs22.aspx (artigo 22.º, n.º 5)
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs5.aspx (artigo 5.º, n.º 2, alínea b))
+https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Rendimentos/Capitais/Documents/Guia_Fiscal_produtos_financeiros.pdf (guia da AT de 2023, páginas 10 e 11)
+Conta verificada: 1000 × 2% = 20; 20 × 28% = 5,60; 20 − 5,60 = 14,40. Story: 50 × 28% = 14; 50 − 14 = 36

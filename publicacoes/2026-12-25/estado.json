@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-25",
+  "serie": "reel",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Juros de um depósito a prazo: quanto fica depois do IRS",
+      "formato": "Reel",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-25/capa.png"
+      ],
+      "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-25/video.mp4",
+      "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-25/capa.png",
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-25/story.png",
+      "descritivo": "Os juros de um depósito a prazo chegam à conta já com o IRS descontado: em regra, 28%.\nUm exemplo com 1000 €, durante um ano, a uma taxa anual de 2% antes de impostos:\n\n1. Juros ilíquidos\n1000 € × 2% = 20 €\n\n2. Retenção na fonte\n20 € × 28% = 5,60 €, que o banco retém e entrega ao Estado\n\n3. Juros líquidos\n20 € − 5,60 € = 14,40 €\n\nO exemplo supõe juros pagos de uma só vez, no fim do ano, por um banco em Portugal a um particular residente em Portugal. Para residentes nos Açores, a taxa é mais baixa.\nComo a taxa é liberatória (o imposto fica pago com a retenção), em regra estes juros não têm de ir à declaração de IRS.\nUm particular residente pode optar por englobá-los, ou seja, somá-los aos outros rendimentos. Nesse caso, tem de englobar todos os rendimentos de capitais (categoria E), e o valor retido conta como pagamento por conta do imposto final.\nGuarde para fazer a conta quando o depósito vencer.\n\n#poupanca #depositoaprazo #IRS #juros #financaspessoais",
+      "texto_alternativo": [
+        "Vídeo desenhado à mão em fundo azul: um vaso com 1000 € dá um fruto de 20 € de juros ao fim de um ano. Uma fatia de 5,60 € vai para o Estado, os restantes 14,40 € caem no cesto da conta e uma cruz mostra que, em regra, estes juros não vão à declaração de IRS."
+      ],
+      "story_texto": "quiz: Juros de 50 €: quanto fica depois de 28% de IRS? | 22 € / 36 € / 45 €; resposta certa: 36 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
