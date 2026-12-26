@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-27",
+  "serie": "story",
+  "fundo": "azul",
+  "publicar_as": "18:00",
+  "proposta": 1,
+  "estado": "so_story",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Quiz sobre a dedução dos planos de poupança-reforma (PPR) no IRS (20%)",
+      "formato": "só story",
+      "imagens": [],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-27/story.png",
+      "descritivo": "",
+      "texto_alternativo": [],
+      "story_texto": "quiz: Que percentagem do valor aplicado num PPR se deduz no IRS? | 10% / 20% (certa) / 30%"
+    }
+  }
+}

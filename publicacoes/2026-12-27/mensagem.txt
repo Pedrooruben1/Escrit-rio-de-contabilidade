@@ -1,0 +1,17 @@
+Proposta para domingo, 27/12/2026 · story
+
+Recomendação: Só story, porque domingo é dia de story na grelha e não encontrei notícia já em vigor que mude alguma coisa para as pessoas.
+
+Tema: Quiz sobre a dedução dos planos de poupança-reforma (PPR) no IRS
+Porquê este tema: a dedução conta os valores aplicados em cada ano, por isso contam para o IRS de 2026 os valores aplicados até 31 de dezembro. São dedutíveis à coleta 20% dos valores aplicados, com um limite por pessoa que depende da idade a 1 de janeiro desse ano: 400 € com menos de 35 anos, 350 € dos 35 aos 50 e 300 € com mais de 50. Num exemplo, quem tinha 40 anos a 1 de janeiro e aplica 1000 € tem uma dedução de 200 €, se couber no limite global das deduções do agregado e houver coleta (imposto calculado) suficiente. Os valores aplicados depois da passagem à reforma não são dedutíveis. Se houver reembolso fora das condições da lei, em regra as importâncias deduzidas são acrescidas à coleta do IRS, majoradas em 10% por cada ano ou fração desde aquele em que foi exercido o direito à dedução.
+Fundo: azul #17324D, texto creme #F7F5F0, destaque âmbar #E09F3E
+Publicar às: story à mão no domingo, 27/12, à hora que quiserem
+
+Story: quiz: Que percentagem do valor aplicado num PPR se deduz no IRS? | 10% / 20% / 30%; resposta certa: 20%, até ao limite que corresponde à idade (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre por baixo do desenho, na aplicação)
+
+Fonte:
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx (Estatuto dos Benefícios Fiscais, artigo 21.º)
+https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78.aspx (Código do IRS, artigo 78.º)
+Conta verificada: 20% de 1000 € = 200 €, abaixo do limite de 350 €
+
+Story para domingo, 27/12: publicar à mão. Não precisa de resposta; para outra proposta, não, seguido do que preferem.
