@@ -1,0 +1,20 @@
+{
+ "semana_inicio": "2026-12-28",
+ "semana_fim": "2027-01-03",
+ "prazos": [
+  {
+   "data": "2026-12-28",
+   "titulo": "Pagamento do IVA de outubro",
+   "quem": "Empresas e independentes no regime normal mensal do IVA",
+   "descricao": "Pagamento do IVA apurado na declaração de outubro, pelos sujeitos passivos do regime normal mensal.",
+   "fonte": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/calendario_fiscal/Documents/Obrigacoes_pagamento.pdf"
+  },
+  {
+   "data": "2026-12-31",
+   "titulo": "IUC dos veículos com matrícula de dezembro",
+   "quem": "Quem tem veículos cujo aniversário da matrícula é em dezembro",
+   "descricao": "Pagamento do Imposto Único de Circulação dos veículos cujo aniversário da matrícula ocorre em dezembro. A partir de 2027, as datas de pagamento deixam, em regra, de depender do mês da matrícula.",
+   "fonte": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/calendario_fiscal/Documents/Obrigacoes_pagamento.pdf"
+  }
+ ]
+}

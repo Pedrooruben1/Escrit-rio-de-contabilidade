@@ -1,0 +1,38 @@
+{
+  "data": "2026-12-28",
+  "serie": "prazos",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Prazos da semana de 28/12 a 03/01: pagamento do IVA de outubro (até 28/12) e do IUC dos veículos com matrícula de dezembro (até 31/12), com as datas do IUC em 2027",
+      "formato": "carrossel de 4 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-28/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-28/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-28/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-28/slide_4.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-28/story.png",
+      "descritivo": "Em regra, o Imposto Único de Circulação (IUC) dos veículos com matrícula de dezembro paga-se até quinta, 31.\n\nDois pagamentos desta semana:\n1. Até segunda, 28 de dezembro: pagamento do IVA apurado na declaração de outubro, pelos sujeitos passivos do regime normal mensal.\n2. Até quinta, 31 de dezembro: pagamento do IUC dos veículos cujo aniversário da matrícula é em dezembro.\n\nO que muda no IUC em 2027:\nEm regra, o mês da matrícula deixa de contar para a data de pagamento. Passa a contar o total anual do IUC de cada contribuinte, somados os veículos que tenha a 1 de janeiro.\nAté 500 €: paga-se de uma só vez, em outubro.\nMais de 500 €: paga-se em duas prestações, em julho e outubro, ou tudo em julho.\n\nExemplo: dois carros com IUC de 150 € e 180 € somam 330 €, a pagar em outubro. Com 300 € e 260 €, o total é 560 €: paga-se em julho e outubro, ou tudo em julho.\n\nNo ano em que o veículo é matriculado em Portugal, o prazo é outro: 30 dias a contar do fim do prazo legal para o registo.\nA partir de 2028, em regra, o pagamento começa em abril.\n\nEnvie a quem tem mais do que um carro.\n#iuc #iva #prazosfiscais #impostos",
+      "texto_alternativo": [
+        "Fundo azul com a frase \"Pagamento do IVA de outubro até 28/12, no regime mensal\". Por baixo, quatro folhas com os dias 28 a 31 presas a uma corda, com o 28 a âmbar e uma seta para um documento do IVA de outubro e uma moeda.",
+        "Fundo azul com a frase \"Até 31/12: IUC dos veículos com matrícula de dezembro\". Por baixo, a mesma corda com o dia 31 a âmbar e uma seta para um carro, ao lado de uma moeda.",
+        "Fundo azul com a frase \"Em 2027, um IUC total até 500 € paga-se em outubro\". Por baixo, a conta de exemplo 150 € + 180 € = 330 € e dois carros numa estrada com as iniciais dos doze meses e uma bandeira âmbar em outubro.",
+        "Fundo azul com a frase \"IUC total acima de 500 € em 2027: julho e outubro, ou tudo em julho\". Por baixo, a conta de exemplo 300 € + 260 € = 560 € e a mesma estrada com duas bandeiras âmbar: julho (1.ª prestação ou tudo) e outubro (2.ª prestação)."
+      ],
+      "story_texto": "quiz: Em 2027, quando se paga um IUC total de 150 €? | No mês da matrícula / Em abril / Em outubro; resposta certa: Em outubro, se for esse o total anual do contribuinte"
+    }
+  }
+}
