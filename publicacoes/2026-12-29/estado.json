@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-29",
+  "serie": "story",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "so_story",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Quiz sobre o prazo de arquivo das faturas de uma empresa (10 anos)",
+      "formato": "só story",
+      "imagens": [],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-29/story.png",
+      "descritivo": "",
+      "texto_alternativo": [],
+      "story_texto": "quiz: Em regra, durante quantos anos uma empresa guarda as faturas? | 5 anos / 7 anos / 10 anos (certa)"
+    }
+  }
+}
