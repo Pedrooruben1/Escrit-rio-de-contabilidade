@@ -1,0 +1,40 @@
+{
+  "data": "2026-12-30",
+  "serie": "aprender",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Taxa de esforço: o que é, como se calcula e o limite geral recomendado aos bancos nos créditos novos (45%)",
+      "formato": "carrossel de 5 imagens",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/slide_5.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-30/story.png",
+      "descritivo": "Para quem está a pensar pedir crédito: a taxa de esforço é uma das contas que o banco faz antes de decidir.\n\nMede o peso das prestações mensais de todos os créditos no rendimento líquido, ou seja, depois de impostos e contribuições obrigatórias para a Segurança Social. Entram as prestações dos créditos que já existem e a do crédito novo.\n\nExemplo simplificado (taxa fixa, por isso sem subida simulada dos juros), com 2 000 € líquidos por mês:\n1. Prestações: 150 € do carro + 450 € da casa = 600 €.\n2. Taxa de esforço: 600 € ÷ 2 000 € = 30%.\n3. Limite geral de 45%: 2 000 € × 45% = 900 € em prestações.\n\nO limite é uma recomendação do Banco de Portugal aos bancos. Desceu de 50% para 45% nos contratos novos avaliados a partir de 1 de agosto de 2026, com uma margem para exceções e algumas operações excluídas, como os cartões de crédito. As novas regras não se aplicam aos créditos já contratados.\n\nNos créditos com taxa variável ou mista, o banco soma à taxa de juro uma subida simulada: 0,5 pontos percentuais em prazos até 5 anos, 1 ponto acima de 5 e até 10 anos, e 1,5 pontos acima de 10 anos. Por isso, a taxa de esforço calculada pelo banco pode ser mais alta do que a que resulta da prestação atual.\n\nEnvie a quem anda a fazer contas a um crédito.\n#taxadeesforco #credito #creditohabitacao #financaspessoais",
+      "texto_alternativo": [
+        "Fundo azul com a frase \"Taxa de esforço: a parte do rendimento líquido que vai para prestações de crédito\". Por baixo, um camião cujo estrado representa o rendimento, com uma caixa âmbar de prestações a ocupar uma parte.",
+        "Frase \"Exemplo: 150 € do carro e 450 € da casa. Prestações do mês: 600 €\". Por baixo, o camião com duas caixas, a do carro (150 €) e a da casa (450 €), e uma chaveta âmbar que soma 600 €.",
+        "Frase \"600 € ÷ 2 000 € de rendimento líquido: a taxa de esforço é 30%\". Por baixo, o camião em cima de uma balança, com 600 € de carga num estrado de 2 000 €, e um mostrador âmbar com 30%.",
+        "Frase \"Limite geral recomendado aos bancos no crédito novo: 900 € em cada 2 000 €, ou seja, 45%\". Por baixo, o camião com a caixa de 600 € e uma bandeira âmbar mais à frente no estrado, com 45% = 900 €.",
+        "Frase \"Em taxa variável ou mista, a conta do banco inclui juros com uma subida simulada\". Por baixo, a caixa da casa cresce com um acrescento âmbar a tracejado, \"+ juros\", e fica mais perto da bandeira dos 45%."
+      ],
+      "story_texto": "quiz: 1 500 € líquidos, 300 € de prestações: qual é a taxa de esforço? | 15% / 20% (certa) / 30% (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
