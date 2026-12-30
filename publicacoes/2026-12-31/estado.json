@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-31",
+  "serie": "story",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "so_story",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Quiz sobre o dia que conta para a situação familiar no IRS (31 de dezembro)",
+      "formato": "só story",
+      "imagens": [],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2026-12-31/story.png",
+      "descritivo": "",
+      "texto_alternativo": [],
+      "story_texto": "quiz: No IRS de 2026, que dia conta para a situação familiar? | 1 de janeiro de 2026 / 31 de dezembro de 2026 (certa) / Dia da entrega"
+    }
+  }
+}
