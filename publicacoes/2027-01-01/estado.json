@@ -1,0 +1,32 @@
+{
+  "data": "2027-01-01",
+  "serie": "reel",
+  "fundo": "azul",
+  "publicar_as": "13:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "Fundo de emergência: o que é, quanto guardar e onde",
+      "formato": "Reel",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-01/capa.png"
+      ],
+      "video": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-01/video.mp4",
+      "capa": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-01/capa.png",
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-01/story.png",
+      "descritivo": "Um fundo de emergência é dinheiro guardado à parte para despesas que ninguém planeou.\nServe para uma avaria do carro, um problema de saúde ou um período de desemprego. As férias e as compras da semana ficam de fora.\n\n1. Quanto guardar\nPor regra, a DECO PROteste recomenda cerca de seis salários. O valor varia com os rendimentos, as despesas fixas, os dependentes e a estabilidade profissional. Consoante a situação, quatro podem ser suficientes.\n\n2. Um exemplo com um ordenado de 1000 €\n6 × 1000 € = 6000 €\n4 × 1000 € = 4000 €\n\n3. Quanto tempo demora\nA juntar 100 € por mês, são 60 meses até aos 6000 € e 40 meses até aos 4000 €. A conta não inclui juros.\n\n4. Onde guardar\nNuma conta só para isso, em produtos de capital garantido e fáceis de levantar. A DECO PROteste indica depósitos a prazo, de preferência até um ano, que se possam levantar a qualquer momento, e Certificados de Aforro, que só podem ser resgatados a partir dos três meses após a subscrição.\n\nEnvie a quem quer começar a poupar este ano.\n\n#fundodeemergencia #poupanca #orcamentofamiliar #financaspessoais",
+      "texto_alternativo": [
+        "Vídeo desenhado à mão em fundo azul: um carro fica com um pneu vazio e recebe uma roda âmbar com o símbolo do euro, que representa o fundo de emergência. Seis ordenados de 1000 € somam 6000 €, o que leva 60 meses a juntar com 100 € por mês."
+      ],
+      "story_texto": "sondagem: Se a máquina de lavar avariar, há reserva para a conta? | Sim / Ainda não (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
