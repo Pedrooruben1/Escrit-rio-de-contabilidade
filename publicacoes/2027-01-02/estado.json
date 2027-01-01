@@ -1,0 +1,46 @@
+{
+  "data": "2027-01-02",
+  "serie": "curiosidade",
+  "fundo": "azul",
+  "publicar_as": "18:00",
+  "proposta": 1,
+  "estado": "pendente",
+  "enviado_em": null,
+  "tentativas": 0,
+  "opcao_aprovada": null,
+  "publicar_video": false,
+  "media_id": null,
+  "permalink": null,
+  "ultima_resposta": null,
+  "opcoes": {
+    "A": {
+      "tema": "A história do imposto do selo, de 1660 até hoje",
+      "formato": "carrossel de 8 imagens (história)",
+      "imagens": [
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_1.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_2.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_3.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_4.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_5.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_6.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_7.png",
+        "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/slide_8.png"
+      ],
+      "video": null,
+      "capa": null,
+      "story": "https://raw.githubusercontent.com/Pedrooruben1/Escrit-rio-de-contabilidade/claude/publicacoes/publicacoes/2027-01-02/story.png",
+      "descritivo": "O imposto mais antigo do sistema fiscal português tem mais de 360 anos e ainda hoje se cobra: é o imposto do selo.\n\nFoi criado por alvará de 24 de dezembro de 1660. Durante muito tempo, uma das formas de o pagar era escrever em papel selado. Em 1982, a taxa desse papel foi atualizada para 40 escudos.\n\nO papel selado foi abolido e deixou de ser válido a 1 de janeiro de 1987. A estampilha fiscal foi abolida como forma de pagamento na reforma de 2000.\n\nHoje o imposto aplica-se aos atos, contratos e operações previstos na Tabela Geral do Imposto do Selo. Um exemplo com um contrato de arrendamento:\n\n1. Renda mensal\n800 €\n\n2. Taxa\n10% sobre a renda de um mês\n\n3. Resultado\n800 € × 10% = 80 €\n\nEste valor é, em regra, encargo do senhorio. O exemplo é simplificado: a lei prevê isenções para alguns contratos de arrendamento, e um aumento de renda acordado entre as partes também está sujeito a imposto, sobre o valor do aumento.\n\nEnvie a quem ainda se lembra do papel selado.\n\n#impostodoselo #historia #arrendamento #impostos",
+      "texto_alternativo": [
+        "Um documento de 1660 e uma janela de ecrã com a palavra hoje, ambos com o mesmo selo âmbar, ligados por uma seta. Texto: Um imposto criado em 1660 ainda hoje se cobra em Portugal.",
+        "Um pergaminho com a data 24 dez 1660, um selo âmbar e uma pena a escrever. Texto: O imposto do selo nasceu com um alvará de 24 de dezembro de 1660.",
+        "Três moedas de escudo com o valor 40$00 e uma seta para uma folha com um selo âmbar no topo. Texto: Uma das formas de o pagar era comprar papel selado. Em 1982, a taxa subiu para 40 escudos.",
+        "Um calendário com a data 1 jan 1987 e uma seta para uma folha de papel selado riscada com uma cruz âmbar. Texto: O papel selado deixou de ser válido a 1 de janeiro de 1987, há 40 anos.",
+        "Um documento com o lugar do selo vazio e uma estampilha fiscal riscada a âmbar, com o ano 2000. Texto: A estampilha fiscal, que se colava nos documentos, acabou com a reforma de 2000.",
+        "Uma pilha de documentos e uma seta para uma casa e um cheque com um selo âmbar, com as legendas documentos e operações. Texto: De imposto sobre documentos, tende a ser cada vez mais um imposto sobre operações.",
+        "Uma casa e a conta 800 € × 10% = 80 €, com o resultado dentro de um selo âmbar e a indicação: 1 mês de renda. Texto: Exemplo: num arrendamento com renda de 800 € por mês, o imposto é, em regra, 80 €.",
+        "A folha de 1987 e a estampilha de 2000 a tracejado, com um selo âmbar inteiro ao centro. Texto: O papel selado e a estampilha fiscal acabaram. O imposto do selo continua."
+      ],
+      "story_texto": "quiz: Quanto é o imposto do selo de cada cheque? | 0,05 € / 0,50 € / 5 €; resposta certa: 0,05 € (a imagem do story vai no Telegram; o autocolante coloca-se na zona livre a meio, na aplicação)"
+    }
+  }
+}
